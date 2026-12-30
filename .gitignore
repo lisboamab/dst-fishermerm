@@ -1,0 +1,14 @@
+__pycache__/
+
+# Arquivos da DLC Shipwrecked e imagens feitas com recortes da arte da Klei: nunca vão para o git.
+# Para recriá-los: fonte/importar_assets.py e depois fonte/gerar_capa.py
+fishermerm-to-together/anim/
+fishermerm-to-together/sound/
+fishermerm-to-together/images/
+fishermerm-to-together/modicon.*
+fishermerm-to-together/preview.jpg
+workshop/*.png
+workshop/*.jpg
+*.fsb
+*.fev
+*.tex

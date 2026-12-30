@@ -1,0 +1,74 @@
+[h1]Fishermerm to Together (Wurt)[/h1]
+
+[h2]English[/h2]
+
+Brings the Fishermerm from Shipwrecked to Don't Starve Together. Wurt can build its hut and a pond, and it fishes on its own. Every player on the server needs the mod.
+
+[b]Buildings[/b]
+[list]
+[*]Fishermerm's Hut: 6 boards, 6 cut reeds, 3 freshwater fish, 1 tentacle spots. Home for 2 fishers.
+[*]Dug Pond: 20 ice, 8 cut reeds, 4 freshwater fish. Freezes in winter, spawns no frogs or mosquitoes, and a shovel removes it.
+[*]Both are in Wurt's own crafting tab, need an Alchemy Engine and can go on any ground.
+[/list]
+
+[b]Fishermerms[/b]
+[list]
+[*]They fish in whatever water is closest to the hut, pond or sea, and bring home what they catch far away.
+[*]Mostly common fish of the place and season, plus kelp, bull kelp stalks, driftwood, bottles, reeds and bone shards. Other fish and tentacle spots are rare.
+[*]They never attack. Hit one and nearby merms fight back, even against Wurt.
+[*]A living Merm King makes them tougher, faster and better at fishing.
+[*]They stop when there is a lot of catch lying around, so pick it up.
+[/list]
+
+[b]Options[/b]
+Fishing pace, fisher bonus, Merm King bonus, fear of other players, and language (English, Português, 简体中文).
+
+[h2]Português[/h2]
+
+Traz o Fishermerm de Shipwrecked para o Don't Starve Together. A Wurt constrói a casa dele e um lago, e ele pesca sozinho. Todos os jogadores do servidor precisam do mod.
+
+[b]Construções[/b]
+[list]
+[*]Casa do Fishermerm: 6 tábuas, 6 juncos, 3 peixes de água doce, 1 pele de tentáculo. Abriga 2 pescadores.
+[*]Lago Cavado: 20 gelos, 8 juncos, 4 peixes de água doce. Congela no inverno, não gera sapos nem mosquitos, e uma pá o desfaz.
+[*]As duas ficam na aba da Wurt, pedem a Máquina de Alquimia e podem ser feitas em qualquer terreno.
+[/list]
+
+[b]Fishermerms[/b]
+[list]
+[*]Pescam na água mais próxima da casa, lago ou mar, e trazem para casa o que pescam longe.
+[*]Quase sempre peixes comuns do lugar e da estação, além de alga, pé de alga, madeira, garrafas, junco e osso. Outros peixes e pele de tentáculo são raros.
+[*]Nunca atacam. Bata em um deles e os merms próximos revidam, até contra a Wurt.
+[*]Um Rei Merm vivo os deixa mais fortes, rápidos e melhores de pesca.
+[*]Param quando há muita pesca no chão, então recolha.
+[/list]
+
+[b]Opções[/b]
+Ritmo de pesca, bônus dos pescadores, bônus do Rei Merm, medo de outros jogadores e idioma (English, Português, 简体中文).
+
+[h2]简体中文[/h2]
+
+把《海难》中的渔夫鱼人带到《饥荒联机版》。沃特可以建造它的小屋和池塘，它会自己钓鱼。服务器中的所有玩家都需要安装本模组。
+
+[b]建筑[/b]
+[list]
+[*]渔夫鱼人小屋：木板 ×6、采下的芦苇 ×6、淡水鱼 ×3、触手皮 ×1。可住 2 位渔夫。
+[*]人工池塘：冰 ×20、采下的芦苇 ×8、淡水鱼 ×4。冬天结冰，不生成青蛙或蚊子，可用铲子移除。
+[*]两者都在沃特的专属制作栏，需要炼金引擎，可建在任何地皮上。
+[/list]
+
+[b]渔夫鱼人[/b]
+[list]
+[*]在离小屋最近的水域钓鱼，池塘或大海都行，并把远处的收获带回家。
+[*]大多是当地当季的常见鱼，还有海带叶、公牛海带茎、浮木桩、瓶子、芦苇和骨头碎片。其他鱼和触手皮很少见。
+[*]从不攻击。攻击渔夫，附近的鱼人会反击，沃特也不例外。
+[*]有鱼人之王时，它们更强壮、更快，也更会钓鱼。
+[*]地上收获太多时会停止钓鱼，记得捡走。
+[/list]
+
+[b]选项[/b]
+钓鱼频率、渔夫加成、鱼人之王加成、害怕其他玩家、语言（English、Português、简体中文）。
+
+[h2]Credits · Créditos · 鸣谢[/h2]
+
+Fishermerm art, animation and sound: Klei Entertainment (Don't Starve: Shipwrecked). Mod code: lisboamab.
